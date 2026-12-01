@@ -325,6 +325,7 @@ td.r,th.r{text-align:right}
       <h3 data-en="Five stages, each changing one variable" style="margin-bottom:6px">五個階段、每次只改一個變因</h3>
       <p class="note" style="margin:0 0 6px" data-en="Average efficiency of each stage's best condition; the stepped area is the best result so far. Dashed line: control cell without the hole-selective layer (17.86%).">每階段最佳條件的平均效率；階梯面積為「目前最佳」；虛線為無電洞選擇層的對照組（17.86%）。</p>
       <div class="fig" id="stagefig"><svg id="stageSvg" role="img" aria-label="五階段平均效率"></svg></div>
+      <p class="note" data-en="Stage 1 first dropped to 14.94%: J&lt;sub&gt;sc&lt;/sub&gt; barely changed, so light absorption was fine; V&lt;sub&gt;oc&lt;/sub&gt; and FF fell, so the loss came from the interface.">第 1 階段效率先降到 14.94%：J<sub>sc</sub> 幾乎不變，代表光吸收正常；V<sub>oc</sub> 與 FF 下降，代表損失出在介面。</p>
     </div>
     <div>
       <table class="stack" id="stageTbl"></table>
@@ -341,7 +342,7 @@ td.r,th.r{text-align:right}
         <div><b>81.33%</b><span>FF</span></div>
         <div><b>1.55</b><span>R<sub>s</sub> (Ω·cm²)</span></div>
       </div>
-      <p class="mech" data-en="C-V / G-V show field-effect passivation (more negative fixed charge) and chemical passivation (fewer interface traps) improving together. XPS fitting shows a slightly lower Mo⁶⁺ fraction, consistent with annealing creating oxygen vacancies in MoO&lt;sub&gt;x&lt;/sub&gt;.">C-V／G-V 顯示場效鈍化（負固定電荷增加）與化學鈍化（介面缺陷減少）同時改善；XPS 分峰顯示 Mo⁶⁺ 比例略為下降，與退火促進 MoO<sub>x</sub> 氧空缺形成的推論一致。</p>
+      <p class="mech" data-en="C-V / G-V show field-effect passivation (more negative fixed charge) and chemical passivation (fewer interface traps) improving together.">C-V／G-V 顯示場效鈍化（負固定電荷增加）與化學鈍化（介面缺陷減少）同時改善。</p>
     </div>
     <div>
       <h3 data-en="Why it works: C-V / G-V before and after annealing">機制：退火前後的 C-V／G-V</h3>
@@ -385,7 +386,7 @@ td.r,th.r{text-align:right}
 </div></section>
 
 <section class="band dark" id="tool"><div class="wrap">
-  <h2 data-en="Troubleshooting: DP-oil contamination in the evaporator">設備異常排除：蒸鍍機 DP 油污染</h2>
+  <h2 data-en="Equipment troubleshooting">設備異常排除</h2>
   <div class="big2">
     <div><b data-en="2 weeks">2 週</b><span data-en="Back online, with 4 classmates">與 4 位同學一起復機</span></div>
     <div class="vs"><b data-en="3+ months">3 個月+</b><span data-en="Vendor's downtime estimate">廠商預估停機時間</span></div>
@@ -423,11 +424,20 @@ td.r,th.r{text-align:right}
           <li data-en="&lt;b&gt;Leak:&lt;/b&gt; a line idle for years was opened directly and its aged fitting failed → leak-check any long-idle line before opening it."><b>漏氣：</b>多年未用的管路直接開啟，老化接頭失效 → 久未使用的管路先檢漏再開啟。</li>
           <li data-en="&lt;b&gt;Still failing after cleaning:&lt;/b&gt; a routine wipe can't reach oil that has seeped into heated parts → after backstreaming, check every heated part (e.g. the source shield) one by one and clean with IPA + scraper."><b>清潔後仍異常：</b>常規擦拭清不到滲入受熱零件的油 → 油回流後逐一檢查會受熱的零件（如蒸鍍源遮罩），用 IPA＋刮刀處理。</li>
           <li data-en="&lt;b&gt;Troubleshooting direction:&lt;/b&gt; the first diagnosis was a cooling-line fault → look for physical evidence first (the oil film on the QCM crystal); this cut downtime from a 3+ month estimate to 2 weeks."><b>排查方向：</b>初判為水冷管路故障 → 先找現場證據（QCM 晶片油膜）再定方向，停機從預估 3 個月以上縮短為 2 週。</li>
-          <li data-en="&lt;b&gt;When it counts as fixed:&lt;/b&gt; finishing the clean is not the end → a 30-min pressure hold plus re-made cells back at their usual J-V level."><b>復機標準：</b>清潔完成不等於修好 → 保壓 30 分鐘、重做元件 J-V 回到原水準，才算復機。</li>
+          <li data-en="&lt;b&gt;When it counts as fixed:&lt;/b&gt; finishing the clean is not the end → a 30-min pressure hold plus re-made cells back at their usual J-V level. I didn't log the pressure readings that time; now I record the start and end pressure to get the rate of rise."><b>復機標準：</b>清潔完成不等於修好 → 保壓 30 分鐘、重做元件 J-V 回到原水準，才算復機；當時沒記錄保壓讀值，之後會記下起訖壓力、算升壓率。</li>
         </ul>
         <p class="note" data-en="Passed these on to the juniors in the lab as spoken reminders.">已口頭提醒實驗室學弟妹。</p>
       </div>
     </div>
+  </div>
+  <div class="lesson" style="margin-top:32px">
+    <b data-en="Another case: titanium would not melt (I led the fix, with one assistant)">另一件：鍍鈦無法熔化（主導，一位助手協助）</b>
+    <ul class="retro">
+      <li data-en="&lt;b&gt;Symptom:&lt;/b&gt; Ti would not melt, even with the current above the manual's value for Ti."><b>現象：</b>電流已超過原廠手冊對鈦的建議值，鈦仍熔不了。</li>
+      <li data-en="&lt;b&gt;Ruled out one by one:&lt;/b&gt; another material melted → current reading OK; Ti had worked before → not the material; the boat was tight; a new boat still failed → not the boat."><b>逐一排除：</b>其他材料可熔 → 電流讀數正常；鈦先前可穩定使用 → 排除材料；鎢舟已鎖緊；換新鎢舟仍失敗 → 排除鎢舟。</li>
+      <li data-en="&lt;b&gt;Fix:&lt;/b&gt; took out the upper and lower clamps and sanded off the coating built up from past runs, down to bare copper."><b>處置：</b>取出上下夾具，用細砂紙研磨歷次製程累積的鍍層，露出銅接觸面。</li>
+      <li data-en="&lt;b&gt;Verified:&lt;/b&gt; Ti melted under the same conditions, so I judged it a poor clamp contact. Next time I will also measure the voltage drop across the clamps."><b>驗證：</b>同條件再測，鈦可熔化，判斷為夾具接觸不良；下次會再量夾具兩端壓降確認。</li>
+    </ul>
   </div>
 </div></section>
 
@@ -515,7 +525,7 @@ td.r,th.r{text-align:right}
       <h3 data-en="How I work">我是這樣工作的</h3>
       <div class="trait"><b data-en="Evidence first, then conclusions">先找證據，再下結論</b><p data-en="A classmate's workstation wouldn't boot. I ruled out the power supply and peripherals before digging deeper, and found the newly added RAM wasn't a matched kit, so the overclocked memory failed POST.">同學的工作站無法開機：先排除電源與外接設備，再往內查，最後確認是新加的記憶體不是同一套組，超頻下過不了開機自檢。</p></div>
       <div class="trait"><b data-en="Assess the risk before touching the tool">先評估風險，再動手</b><p data-en="I wear a 3M 6003 cartridge (acid gas) when using HF at the wet bench. Before servicing the BaSi₂ evaporation chamber in Feb 2026, I weighed the toxicity of barium-containing dust and added 5N11 particulate filters at my own expense.">在 Wet Bench 使用氫氟酸時配戴 3M 6003 濾毒罐（擋酸性氣體）；2026/02 維護 BaSi₂ 蒸鍍腔體前，考量含鋇粉塵的毒性，自行加購 5N11 濾棉（擋微粒）搭配使用。</p></div>
-      <div class="trait"><b data-en="If code can enforce a rule, don't rely on memory">能用程式規定的，就不靠人記</b><p data-en="During alternative military service I wrote a small Python tool that checks an Excel case list and emails overdue reminders, saving 30+ minutes of manual checking a day.">替代役期間用 Python 寫了案件逾期提醒工具，自動檢查 Excel 並寄出提醒信，每天省下 30 分鐘以上的人工查核。</p></div>
+      <div class="trait"><b data-en="If code can enforce a rule, don't rely on memory">能用程式規定的，就不靠人記</b><p data-en="During alternative military service I wrote a small Python tool that checks an Excel case list and emails overdue reminders, saving an estimated 30+ minutes of manual checking a day.">替代役期間用 Python 寫了案件逾期提醒工具，自動檢查 Excel 並寄出提醒信，估計每天省下 30 分鐘以上的人工查核。</p></div>
     </div>
     <div>
       <h3 data-en="Outside work">工作以外</h3>
