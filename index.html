@@ -417,13 +417,13 @@ td.r,th.r{text-align:right}
     </div>
     <div>
       <h3 style="margin-bottom:10px" data-en="My role">我的角色</h3>
-      <p data-en="Reporting, inspection and verification, and the liaison with the vendor and my advisor. Finding the oil film on the QCM crystal turned the search from the cooling line back to contamination.">負責回報、檢查與驗證，並對接廠商與老師。發現 QCM 晶片上的油膜，讓排查方向從水冷管路回到污染源。</p>
+      <p data-en="Reporting, inspection and verification, and the liaison with the vendor and my advisor. Finding the oil film on the QCM crystal turned the search from the QCM cooling water back to contamination.">負責回報、檢查與驗證，並對接廠商與老師。發現 QCM 晶片上的油膜，讓排查方向從 QCM 水冷回到污染源。</p>
       <div class="lesson">
         <b data-en="Post-incident review: cause → what I do now">事後復盤：原因 → 之後的做法</b>
         <ul class="retro">
           <li data-en="&lt;b&gt;Leak:&lt;/b&gt; a line idle for years was opened directly and its aged fitting failed → leak-check any long-idle line before opening it."><b>漏氣：</b>多年未用的管路直接開啟，老化接頭失效 → 久未使用的管路先檢漏再開啟。</li>
           <li data-en="&lt;b&gt;Still failing after cleaning:&lt;/b&gt; a routine wipe can't reach oil that has seeped into heated parts → after backstreaming, check every heated part (e.g. the source shield) one by one and clean with IPA + scraper."><b>清潔後仍異常：</b>常規擦拭清不到滲入受熱零件的油 → 油回流後逐一檢查會受熱的零件（如蒸鍍源遮罩），用 IPA＋刮刀處理。</li>
-          <li data-en="&lt;b&gt;Troubleshooting direction:&lt;/b&gt; the first diagnosis was a cooling-line fault → look for physical evidence first (the oil film on the QCM crystal); this cut downtime from a 3+ month estimate to 2 weeks."><b>排查方向：</b>初判為水冷管路故障 → 先找現場證據（QCM 晶片油膜）再定方向，停機從預估 3 個月以上縮短為 2 週。</li>
+          <li data-en="&lt;b&gt;Troubleshooting direction:&lt;/b&gt; the first diagnosis was a QCM cooling-water fault → look for physical evidence first (the oil film on the QCM crystal); this cut downtime from a 3+ month estimate to 2 weeks."><b>排查方向：</b>初判為 QCM 探頭水冷異常 → 先找現場證據（QCM 晶片油膜）再定方向，停機從預估 3 個月以上縮短為 2 週。</li>
           <li data-en="&lt;b&gt;When it counts as fixed:&lt;/b&gt; finishing the clean is not the end → a 30-min pressure hold plus re-made cells back at their usual J-V level. I didn't log the pressure readings that time; now I record the start and end pressure to get the rate of rise."><b>復機標準：</b>清潔完成不等於修好 → 保壓 30 分鐘、重做元件 J-V 回到原水準，才算復機；當時沒記錄保壓讀值，之後會記下起訖壓力、算升壓率。</li>
         </ul>
         <p class="note" data-en="Passed these on to the juniors in the lab as spoken reminders.">已口頭提醒實驗室學弟妹。</p>
@@ -433,10 +433,10 @@ td.r,th.r{text-align:right}
   <div class="lesson" style="margin-top:32px">
     <b data-en="Another case: titanium would not melt (I led the fix, with one assistant)">另一件：鍍鈦無法熔化（主導，一位助手協助）</b>
     <ul class="retro">
-      <li data-en="&lt;b&gt;Symptom:&lt;/b&gt; Ti would not melt, even with the current above the manual's value for Ti."><b>現象：</b>電流已超過原廠手冊對鈦的建議值，鈦仍熔不了。</li>
-      <li data-en="&lt;b&gt;Ruled out one by one:&lt;/b&gt; another material melted → current reading OK; Ti had worked before → not the material; the boat was tight; a new boat still failed → not the boat."><b>逐一排除：</b>其他材料可熔 → 電流讀數正常；鈦先前可穩定使用 → 排除材料；鎢舟已鎖緊；換新鎢舟仍失敗 → 排除鎢舟。</li>
+      <li data-en="&lt;b&gt;Symptom:&lt;/b&gt; Ti would not melt, even with the current knob turned above the manual's setting for Ti."><b>現象：</b>電流旋鈕已轉到超過原廠手冊對鈦的建議刻度，鈦仍熔不了。</li>
+      <li data-en="&lt;b&gt;Ruled out one by one:&lt;/b&gt; another material melted → current setting OK; Ti had worked before → not the material; the boat was tight; a new boat still failed → not the boat."><b>逐一排除：</b>其他材料可熔 → 電流設定正常；鈦先前可穩定使用 → 排除材料；鎢舟已鎖緊；換新鎢舟仍失敗 → 排除鎢舟。</li>
       <li data-en="&lt;b&gt;Fix:&lt;/b&gt; took out the upper and lower clamps and sanded off the coating built up from past runs, down to bare copper."><b>處置：</b>取出上下夾具，用細砂紙研磨歷次製程累積的鍍層，露出銅接觸面。</li>
-      <li data-en="&lt;b&gt;Verified:&lt;/b&gt; Ti melted under the same conditions, so I judged it a poor clamp contact. Next time I will also measure the voltage drop across the clamps."><b>驗證：</b>同條件再測，鈦可熔化，判斷為夾具接觸不良；下次會再量夾具兩端壓降確認。</li>
+      <li data-en="&lt;b&gt;Verified:&lt;/b&gt; Ti melted under the same conditions, so I judged it a poor clamp contact. Next time I will measure the resistance between the clamps and the boat, before and after cleaning."><b>驗證：</b>同條件再測，鈦可熔化，判斷為夾具接觸不良；下次會停機量夾具到鎢舟的接觸電阻，比較研磨前後。</li>
     </ul>
   </div>
 </div></section>
@@ -838,15 +838,15 @@ mkPlayer(document.getElementById("pp"), {
 const OIL = "#7a5a2b";
 let e = `<defs><radialGradient id="gshield" cx=".5" cy=".5" r=".6"><stop offset="0" stop-color="#ff6a2b" stop-opacity=".6"/><stop offset="1" stop-color="#ff6a2b" stop-opacity="0"/></radialGradient></defs>`;
 const E = (r, inner, cls = "") => `<g class="el ${cls}" data-r="${r}">${inner}</g>`;
-// cooling water (highlighted when vendor blames it)
-e += `<path d="M352 350 h-14 v60 h14 M448 350 h14 v60 h-14" fill="none" stroke="#3d8bfd" stroke-width="4" opacity=".55"/>`;
-e += E("5", `<path class="glow" d="M352 350 h-14 v60 h14 M448 350 h14 v60 h-14" fill="none" stroke="#3d8bfd" stroke-width="9"/><text x="310" y="392" text-anchor="middle" style="font:700 30px Inter;fill:#3d8bfd">?</text><text x="490" y="392" text-anchor="middle" style="font:700 30px Inter;fill:#3d8bfd">?</text>`);
 // chamber
 e += `<rect x="220" y="40" width="360" height="290" rx="14" fill="var(--bg)" stroke="var(--si)" stroke-width="3"/>`;
 e += E("2", `<rect class="glow" x="226" y="46" width="348" height="278" rx="10" fill="${OIL}" opacity=".3"/>`);
 e += E("3", `<rect x="226" y="46" width="348" height="278" rx="10" fill="${OIL}" opacity=".08"/><g class="wipe"><rect x="240" y="150" width="46" height="30" rx="6" fill="#e9f1ff" stroke="#8d97ad"/><path d="M246 160 h34 M246 168 h34" stroke="#8d97ad"/></g>`);
 // holder, samples, wafer mask
 e += `<rect x="300" y="62" width="200" height="12" rx="3" fill="var(--si)"/>` + [0, 1, 2, 3].map(i => `<rect x="${318 + i * 44}" y="74" width="30" height="6" fill="#2442b8"/>`).join("") + `<rect x="300" y="82" width="200" height="4" fill="var(--mute)"/><rect x="396" y="40" width="8" height="22" fill="var(--si)"/>`;
+// QCM sensor cooling water (highlighted when vendor blames it)
+e += `<path d="M552 140 V100 H630 M570 140 V112 H630" fill="none" stroke="#3d8bfd" stroke-width="4" opacity=".55"/>`;
+e += E("5", `<path class="glow" d="M552 140 V100 H630 M570 140 V112 H630" fill="none" stroke="#3d8bfd" stroke-width="9"/><text x="654" y="117" text-anchor="middle" style="font:700 30px Inter;fill:#3d8bfd">?</text>`);
 // QCM head + crystal + status LED
 e += `<rect x="548" y="140" width="26" height="42" rx="4" fill="var(--mute)"/><rect x="543" y="148" width="7" height="26" rx="2" fill="#d9b85a"/>`;
 e += E("2,3", `<rect x="543" y="148" width="7" height="26" rx="2" fill="${OIL}" opacity=".85"/>`);
@@ -905,7 +905,7 @@ const TS = [
   {zh:"DP 油回流，污染整個腔體", en:"DP oil backstreams into the whole chamber", dz:"失壓保護關閉 DP 閥太慢，擴散幫浦油回流，整個腔體都被污染。", de:"The pressure-loss interlock closes the DP valve too slowly; diffusion-pump oil backstreams and contaminates the whole chamber.", pz:["污染範圍：腔壁、基台、QCM、蒸鍍源遮罩"], pe:["Contaminated: walls, holder, QCM, source shield"]},
   {zh:"更換管路、清潔腔體", en:"Replace the line, clean the chamber", dz:"換掉老化的接頭與管路，依常規流程清潔腔體。", de:"The aged fitting and line are replaced and the chamber is cleaned by the routine procedure.", pz:["常規擦拭腔壁與零件"], pe:["Routine wipe-down of walls and parts"]},
   {zh:"清潔後仍異常", en:"Still failing after cleaning", dz:"重新抽真空後，QCM 仍顯示 XTAL FAIL，無法監測膜厚。", de:"After pump-down the QCM still reads XTAL FAIL and cannot monitor thickness.", pz:["QCM：XTAL FAIL"], pe:["QCM: XTAL FAIL"]},
-  {zh:"回報廠商", en:"Escalated to the vendor", dz:"廠商判斷是水冷管路故障，預估停機 3 個月以上。", de:"The vendor suspected the cooling-water line and estimated 3+ months of downtime.", pz:["廠商預估停機 ≥ 3 個月"], pe:["Vendor estimate: 3+ months down"]},
+  {zh:"回報廠商", en:"Escalated to the vendor", dz:"廠商判斷是 QCM 探頭的水冷異常，預估停機 3 個月以上。", de:"The vendor suspected the QCM sensor's cooling water and estimated 3+ months of downtime.", pz:["廠商預估停機 ≥ 3 個月"], pe:["Vendor estimate: 3+ months down"]},
   {zh:"找證據：QCM 晶片上有油膜", en:"Evidence: oil film on the QCM crystal", dz:"我檢查 QCM 晶片，發現表面有油膜，推論腔內其他零件也還有 DP 油，提出逐一檢查。", de:"I inspected the QCM crystal and found an oil film, inferred other parts still held DP oil, and proposed checking them one by one.", pz:["油膜 → 污染源還在腔內"], pe:["Oil film → a contamination source is still inside"]},
   {zh:"逐一檢查：蒸鍍源遮罩藏油", en:"Part-by-part check: oil inside the source shield", dz:"在蒸鍍源遮罩找到滲入的 DP 油。遮罩在蒸鍍時會被加熱，殘油蒸發後又污染 QCM；常規擦拭清不到滲入的油，所以一開始沒發現。", de:"DP oil had seeped into the evaporation-source shield. The shield heats up during deposition, so the trapped oil evaporated and re-contaminated the QCM. A routine wipe can't reach seeped-in oil, which is why it was missed.", pz:["遮罩受熱 → 殘油蒸發 → QCM 再污染"], pe:["Shield heats → trapped oil evaporates → QCM re-contaminated"]},
   {zh:"處置：IPA＋刮刀、更換 QCM 晶片", en:"Fix: IPA + scraper, new QCM crystal", dz:"用 IPA 和刮刀清除遮罩上的污染鍍膜與殘油，並更換 QCM 晶片。", de:"The contaminated film and oil on the shield were removed with IPA and a scraper, and the QCM crystal was replaced.", pz:["IPA＋刮刀清除滲入的油","更換 QCM 晶片"], pe:["IPA + scraper for seeped-in oil","Replace QCM crystal"]},
